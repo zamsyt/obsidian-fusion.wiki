@@ -12,4 +12,5 @@ https://github.com/zamsyt/obsidian-fusion/assets/102934832/991f13a5-098c-41d9-a3
 ![Fusion-color-variants-light](https://github.com/zamsyt/obsidian-fusion/assets/102934832/f2078c20-ff06-4c5b-8ade-1674466677eb)
 
 ## Notes
-- I haven't tested this on macOS for now.
+- I haven't tested this on macOS for now
+- This has not been tested in whatever the current Insider build is
