@@ -1,3 +1,3 @@
 # Wiki: Fusion theme for Obsidian
 
-[[Fusion v0.4 (beta)]]
+[[Fusion v0.4-beta]]
