@@ -6,3 +6,6 @@ https://github.com/zamsyt/obsidian-fusion/assets/102934832/991f13a5-098c-41d9-a3
 
 ![Fusion-color-variants-dark](https://github.com/zamsyt/obsidian-fusion/assets/102934832/ebed975a-d8fd-41a6-b09f-9ec2f94af135)
 ![Fusion-color-variants-light](https://github.com/zamsyt/obsidian-fusion/assets/102934832/f2078c20-ff06-4c5b-8ade-1674466677eb)
+
+# Notes
+- I haven't tested this on MacOS for now.
