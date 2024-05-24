@@ -13,4 +13,4 @@ https://github.com/zamsyt/obsidian-fusion/assets/102934832/991f13a5-098c-41d9-a3
 
 ## Notes
 - I haven't tested this on macOS for now
-- This has not been tested in whatever the current Insider build is
+- I haven't tested this with Obsidian versions higher than v1.5
